@@ -3,6 +3,7 @@
   border-radius: 0.75rem;
   overflow: hidden;
   height: 100%;
+  width: 100%;
   color: rgb(168, 168, 168);
   font-family:
     system-ui,
@@ -16,6 +17,7 @@
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
 
   .nav {
     padding-inline: 0.75rem;
@@ -53,6 +55,8 @@
 
   .main-content {
     height: 100%;
+    /* allow content to flow on narrow viewports */
+    padding: 0.5rem;
   }
 
   *::-webkit-scrollbar {
