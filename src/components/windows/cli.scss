@@ -1,0 +1,20 @@
+.cli-window {
+  height: 100%;
+  overflow: auto;
+  padding-bottom: 10rem;
+  background-color: #222222;
+
+  div[name="react-console-emulator"] {
+    height: 100%;
+    background-color: transparent !important;
+  }
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: rgba(168, 168, 168, 0.4);
+    border-radius: 4px;
+  }
+}

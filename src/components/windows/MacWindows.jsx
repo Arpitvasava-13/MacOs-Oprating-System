@@ -1,0 +1,43 @@
+import React from "react";
+import { Rnd } from "react-rnd";
+import "./windows.scss";
+
+const MacWindows = ({
+  children,
+  width = "30vw",
+  height = "45vh",
+  windowName,
+  setWindowsState,
+}) => {
+  return (
+    <Rnd
+      default={{
+        width: width,
+        height: height,
+        x: 300,
+        y: 200,
+      }}
+    >
+      <div className="windows">
+        <div className="nav">
+          <div className="dots">
+            <div
+              onClick={() =>
+                setWindowsState((state) => ({ ...state, [windowName]: false }))
+              }
+              className="dot red"
+            ></div>
+            <div className="dot yellow"></div>
+            <div className="dot green"></div>
+          </div>
+          <div className="title">
+            <p>MacOS Window</p>
+          </div>
+        </div>
+        <div className="main-content">{children}</div>
+      </div>
+    </Rnd>
+  );
+};
+
+export default MacWindows;
